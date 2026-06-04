@@ -20,7 +20,7 @@ npm install
 4. Start the app:
 
 ```bash
-node app.js
+node server.js
 ```
 
 Endpoints
